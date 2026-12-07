@@ -1,1 +1,191 @@
-{"app":{"demo":"Demo store — original rebuild from the reel frames. All products and prices are examples.","name":"SWATCH","tagline":"Puffer Co."},"bag":{"checkout":"Checkout (demo)","continueShopping":"Continue shopping","demoNote":"Demo checkout — no payment is taken and no order is really placed.","email":"Email","emailPlaceholder":"you@example.com","empty":"Your bag is empty.","emptyHint":"Pick a colour and a size, then add a puffer to your bag.","invalidEmail":"Please enter a valid email address.","invalidName":"Please enter your name.","name":"Full name","namePlaceholder":"Your name","orderNumber":"Order number","orderPlaced":"Demo order placed!","orderThanks":"Thank you — this was a demo, so nothing is on its way. Your bag has been cleared.","placeOrder":"Place demo order","remove":"Remove","subtotal":"Subtotal","title":"Your bag"},"cold":{"i1title":"Quilted shell","i2text":"Warmth without the weight — recycled down traps air and holds its loft wash after wash.","i2title":"Recycled down fill","i3text":"Open it from the hem when you sit, or vent from the top.","i3title":"Two-way zip","i4text":"Soft binding at the wrist seals the cold out without squeezing.","i4title":"Elastic cuffs","title":"Built for the cold"},"colours":{"berry":"Berry","butter":"Butter","cobalt":"Cobalt","plum":"Plum","tangerine":"Tangerine","title":"Pick a colour"},"footer":{"demoNote":"Demo store — original rebuild from the reel frames. All products and prices are examples.","invalid":"Please enter a valid email address.","newsletter":"Join the colour list","newsletterText":"New colours first, plus 10% off your first demo order. One email a month, no spam.","placeholder":"you@example.com","rights":"SWATCH Puffer Co. All rights reserved.","subscribe":"Subscribe","success":"You are on the list — welcome to SWATCH!"},"hero":{"addToBag":"Add to bag","added":"Added to bag","badge":"The colour drop","desc":"The everyday puffer, cut oversized and stuffed with recycled down. Pick a colour and watch the whole page turn that colour — the jacket changes with it.","floodNote":"It floods the stage","freeShipping":"Free shipping over $75 · 30-day returns","qtyLabel":"Quantity","sizeLabel":"Size","sizeRequired":"Please pick a size first.","total":"Total"},"more":{"subtitle":"Same warm cut, more colours. Tap any card to make it the hero — the page floods with its colour.","title":"More puffers"},"nav":{"about":"About","bag":"Bag","colours":"Colours","range":"Range","shop":"Shop"},"products":{"berry":{"desc":"Deep berry pink — rich, warm and a little bit loud.","name":"Berry Puffer"},"butter":{"desc":"Soft butter yellow — sunshine for the coldest days.","name":"Butter Puffer"},"cobalt":{"desc":"Electric blue with a deep, cold-weather shine.","name":"Cobalt Puffer"},"plum":{"desc":"A dark plum that reads almost black in low light.","name":"Plum Puffer"},"tangerine":{"desc":"Bright, bold and impossible to miss on a grey street.","name":"Tangerine Puffer"}},"range":{"shopAll":"Shop all","subtitle":"Five colours. One jacket.","title":"The whole range","view":"View"},"reviews":{"r1name":"Layla M.","r1text":"I picked Tangerine and the whole page turned orange — then the jacket arrived in exactly that colour. Warmest coat I own.","r2name":"Omar K.","r2text":"Bought the Cobalt one for winter trips. Packs into its pocket and still looks new after three washes.","r3name":"Sara A.","r3text":"The Berry puffer is lighter than my old coat and twice as warm. Sizing runs oversized, just like the photos.","title":"What wearers say","verified":"Verified demo review"},"sizes":{"l":"L","m":"M","s":"S","xl":"XL","xs":"XS"},"split":{"left":"Left side","right":"Right side","subtitle":"Can't decide? Drag the line. Pick a colour for each side.","title":"Colour split"},"turn":{"back":"Back","front":"Front","hint":"Flip it to see the back — same quilt, clean finish.","title":"Turn it around"},"ui":{"close":"Close","viewProduct":"View this puffer"}}
+{
+  "nav": {
+    "links": [
+      "Straps",
+      "Bundles",
+      "Gift"
+    ],
+    "cart": "Cart",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Straps for the watch you already own",
+    "title": "Change the strap. Keep the watch.",
+    "subtitle": "One hundred and twelve straps in nine materials, sized for 18, 20 and 22 mm lugs. Ordered today, on your wrist Thursday.",
+    "cta": "Shop straps",
+    "secondary": "Find your lug width",
+    "badge": {
+      "label": "Ships",
+      "value": "Same day"
+    },
+    "photoAlt": "Colourful watch straps arranged on a light surface"
+  },
+  "categories": {
+    "items": [
+      "Leather · 34 straps",
+      "Rubber · 28 straps",
+      "Nato · 31 straps",
+      "Steel · 19 straps"
+    ]
+  },
+  "products": {
+    "eyebrow": "Bestsellers",
+    "title": "Six that leave the shelf fastest",
+    "intro": "All prices include a spring-bar tool and two spare bars.",
+    "addLabel": "Add",
+    "items": [
+      {
+        "name": "Sahara leather 20",
+        "price": "EGP 890",
+        "meta": "Tan · 20 mm",
+        "tag": "Bestseller"
+      },
+      {
+        "name": "Cairo nato 22",
+        "price": "EGP 540",
+        "meta": "Navy · 22 mm",
+        "tag": ""
+      },
+      {
+        "name": "Reef rubber 20",
+        "price": "EGP 690",
+        "meta": "Teal · 20 mm",
+        "tag": "New"
+      },
+      {
+        "name": "Onyx leather 18",
+        "price": "EGP 940",
+        "meta": "Black · 18 mm",
+        "tag": ""
+      },
+      {
+        "name": "Mesh steel 22",
+        "price": "EGP 1,250",
+        "meta": "Steel · 22 mm",
+        "tag": "Limited"
+      },
+      {
+        "name": "Sunset nato 20",
+        "price": "EGP 560",
+        "meta": "Orange · 20 mm",
+        "tag": "Sale"
+      }
+    ]
+  },
+  "spotlight": {
+    "eyebrow": "Strap of the month",
+    "title": "Sahara leather",
+    "body": "Vegetable-tanned leather from a small tannery outside Cairo, cut at 20 mm, with a quick-release bar so you need no tool at all.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "20 mm"
+      },
+      {
+        "label": "Length",
+        "value": "75 / 120 mm"
+      },
+      {
+        "label": "Leather",
+        "value": "Vegetable tanned"
+      },
+      {
+        "label": "Buckle",
+        "value": "Brushed steel"
+      }
+    ],
+    "price": "EGP 890",
+    "photoAlt": "A tan leather watch strap laid out"
+  },
+  "lookbook": {
+    "eyebrow": "On the wrist",
+    "title": "Four ways people wear it",
+    "items": [
+      {
+        "caption": "Diver on rubber"
+      },
+      {
+        "caption": "Dress watch on tan"
+      },
+      {
+        "caption": "Field watch on nato"
+      },
+      {
+        "caption": "Vintage on mesh"
+      }
+    ]
+  },
+  "press": {
+    "title": "In print",
+    "items": [
+      "Hodinkee — straps worth more than the watch",
+      "GQ Middle East — the easy upgrade",
+      "WatchUSeek — a Cairo strap maker to know"
+    ]
+  },
+  "news": {
+    "eyebrow": "Sizing",
+    "title": "Not sure of your lug width?",
+    "body": "Measure between the lugs in millimetres, or send a photo of the watch with a ruler beside it and we will tell you. Wrong size ships back free.",
+    "note": "18, 20 and 22 mm in stock. 19 and 21 mm by order."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Watch model and lug width",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Seiko SKX007, 22 mm",
+    "submit": "Send",
+    "success": "Sent. We confirm the width and ship the same day.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Straproom makes and stocks 112 watch straps in Cairo, sized for 18, 20 and 22 mm lugs, with quick-release bars as standard.",
+    "columns": [
+      {
+        "title": "Shop",
+        "links": [
+          "Leather",
+          "Rubber",
+          "Nato",
+          "Steel"
+        ]
+      },
+      {
+        "title": "Help",
+        "links": [
+          "Lug width guide",
+          "Fitting video",
+          "Returns",
+          "Gift cards"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "WhatsApp",
+          "Instagram",
+          "Email"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Straproom",
+    "note": "Free returns within 14 days.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "STRAPROOM — Change the strap. Keep the watch.",
+    "description": "One hundred and twelve straps in nine materials, sized for 18, 20 and 22 mm lugs. Ordered today, on your wrist Thursday."
+  }
+}
